@@ -1467,14 +1467,14 @@ sequences:
     hash: a36e5be743a17b2c941e1b86c17414f2
     sequence: 3
   _seminars/2026-10-07.md:
-    hash: 0ed7d2e691358a4f34119375d4e45d2d
-    sequence: 3
+    hash: 88f485a62367d00c09736de61b4fc9a1
+    sequence: 4
   _seminars/2026-10-21.md:
     hash: 0f87d45f19d2ff5b2950fe989d9d3d3b
     sequence: 8
   _seminars/2026-11-04.md:
-    hash: 450e71b0a12097cab0eda30ba9668225
-    sequence: 3
+    hash: dbe1a242a04439b0d2b7cfe92a87bcec
+    sequence: 4
   _seminars/2026-11-18.md:
     hash: d47869fef4ff60029489234a014c8019
     sequence: 3
@@ -1485,11 +1485,11 @@ sequences:
     hash: 1e9f9f153ff2818099eb792ffc4bc092
     sequence: 3
   _seminars/2027-01-13.md:
-    hash: 0b8a635e0442b2cac181babb243e08d2
-    sequence: 2
+    hash: cd2d97ad1e3a29db1682ddd18d774aae
+    sequence: 4
   _seminars/2027-01-27.md:
-    hash: 1f1254e0b4bc03857c419739e9d615d7
-    sequence: 1
+    hash: f004940c0479242fcfa6f52c9b8e7cd1
+    sequence: 2
   _seminars/2027-02-10.md:
     hash: c044eaed8fb0b0ffc1256902a0307fc6
     sequence: 2
@@ -1509,8 +1509,8 @@ sequences:
     hash: 7990ca98bd1fc7d212b5b489823b3938
     sequence: 1
   _seminars/2027-05-05.md:
-    hash: 8c767680b0fd7751ef3582cc7eb2821f
-    sequence: 1
+    hash: 602ddcf840b2ced1912cbc0cabe9fcf1
+    sequence: 2
   _seminars/2027-05-19.md:
     hash: 88da98574c35101c461a004211534cae
     sequence: 1
