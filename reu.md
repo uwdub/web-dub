@@ -1,7 +1,21 @@
 ---
 layout: base/bar/bar-sidebar-right
-title: "DUB REU Program Summer 2026"
+title: "DUB REU Program"
 ---
+
+<!----------------------------------------------------------------------------->
+
+## Update for Summer 2027
+
+We are not able to run a centralized DUB REU program for Summer 2027, but hope to resume the program in the future.
+
+Students interested in REU opportunities in Human Computer Interaction & Design at the University of Washington
+are welcome to reach out to individual labs to see if there may be independent REU positions available for Summer 2027.
+
+For questions about the program, email dubreu [at] uw.edu.
+
+{% comment %}
+Archive of Summer 2026 content.
 
 <!----------------------------------------------------------------------------->
 
@@ -153,3 +167,4 @@ We offer a range of opportunities for students to develop their research skills 
 **I have a question that is not answered here. Who can I contact?**
 
 You can email any questions that you may have about the program to dubreu [at] uw.edu.
+{% endcomment %}

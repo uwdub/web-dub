@@ -658,10 +658,11 @@ You can also apply to multiple programs. The important thing is to come join us!
 
 ### Summer Research Experiences for Undergraduates
 
-DUB faculty coordinate a set of summer REU activities for undergraduates from within and outside the University of Washington.
-Information about the Summer 2026 program can found here:
+DUB faculty coordinate summer REU activities 
+for undergraduates from within and outside the University of Washington.
+Information about REU opportunities can be found here:
 
-[DUB REU Program Summer 2026]({{ site.baseurl }}/reu.html)
+[DUB REU Program]({{ site.baseurl }}/reu.html)
 
 </div>
 </div>
